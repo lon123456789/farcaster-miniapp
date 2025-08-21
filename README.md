@@ -9,8 +9,8 @@ Instead of deploying meaningless contracts, this project demonstrates a **useful
 
 ## 📜 Contract Address
 
-* **Contract Address:
-* **BaseScan Link:
+* **Contract Address: 0x49FC7B8f9Df928E4ac94D535102b003a17C66Cc0
+* **BaseScan Link:https://basescan.org/address/0x49fc7b8f9df928e4ac94d535102b003a17c66cc0#code
 
 ---
 
