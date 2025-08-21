@@ -8,9 +8,15 @@ Instead of deploying meaningless contracts, this project demonstrates a **useful
 ---
 
 ## 📜 Contract Address
+Two contracts deployed: the first one creat post cost: 0.00005 ETH and the second one creat post cost: 0.000005 ETH
 
 * **Contract Address: 0x49FC7B8f9Df928E4ac94D535102b003a17C66Cc0
 * **BaseScan Link:https://basescan.org/address/0x49fc7b8f9df928e4ac94d535102b003a17c66cc0#code
+* creat post cost: 0.00005 ETH
+
+* **Contract Address: 0x22Eac1C67C2652b6BA8e500fDfa7e8305b7F4De6
+* **BaseScan Link: https://basescan.org/address/0x22eac1c67c2652b6ba8e500fdfa7e8305b7f4de6#writeContract
+* creat post cost: 0.000005 ETH
 
 ---
 
